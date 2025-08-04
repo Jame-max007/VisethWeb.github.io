@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Application</title>
+    <!-- link file stylesheet css -->
+     <link rel="stylesheet" href="../Github/css/formG2.css">
+</head>
+<body>
+    <Form>
+        <h1>Application form</h1>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter Your Name" required><br><br>
+        <label>Email:</label>
+        <input type="email" placeholder="Enter Your Email" required><br><br>
+        <!-- radio button -->
+         <label>Gender:</label>
+         <label>
+            <input type="radio" name="Gender" value="Male" checked>Male
+            <input type="radio" name="Gender" value="Female">Female
+         </label><br><br>
+         <!-- Combo Box Select -->
+          <label>Nationality:</label>
+          <select>
+            <option value="Cambodian">Cambodian</option>
+            <option value="Indian">Indian</option>
+            <option value="UK">UK</option>
+            <option value="US">US</option>
+            <option value="Africa">Africa</option>
+            <option value="Canada">Canada</option>
+            <option value="Japan">Japan</option>
+          </select><br><br>
+          <!-- checkbox -->
+           <label>Skills:</label>
+           <label><input type="checkbox" name="Skills" value="Asp.Net" checked>Asp.Net</label>
+           <label><input type="checkbox" name="Skills" value="jQuery">jQuery</label><br><br>
+           <label><input type="checkbox" name="Skills" value="MVC">MVC</label>
+           <label><input type="checkbox" name="Skills" value="Sql Server">Sql Server</label><br><br>
+           <!-- radio button -->
+            <label>Post applying for:</label>
+            <label>
+                <input type="radio" name="Post applying" value="Trainee">Trainee
+                <input type="radio" name="Post applying" value="Software Engineer" checked>Software Engineer <br><br>
+                <input type="radio" name="Post applying" value="Team Leader">Team Leader
+                <input type="radio" name="Post applying" value="Project manager">Project manager
+            </label><br><br>
+            <!-- Choose File -->
+             <label>Upload Resume:</label>
+             <input type="file" name="Upload Resume"><br><br>
+            <!-- Type description -->
+            <label>Paste your resume:</label><br>
+            <textarea rows="4" cols="40" placeholder="Sample resume text..."></textarea><br><br>
+            <body style="font-family: 'Ubuntu';color: chocolate; font-size: 20px; background-color: antiquewhite;">
+                <input type="checkbox" name="Notify" value="Notify me the status via Email" checked>Notify me the status via Email <br><br>
+                <input type="radio" name="agree" value="I agree to terms & conditions" checked>I agree to terms & conditions
+            </body>
+            <br><br><input type="submit" value="Submit">&nbsp;&nbsp;
+            <input type="reset" value="Reset">
+    </Form>
+</body>
+</html>
